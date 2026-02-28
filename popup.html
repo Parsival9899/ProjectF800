@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatGPT Account Creator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h3>🤖 ChatGPT Account Creator</h3>
+    </div>
+    
+    <div class="input-group">
+      <label for="countryInput">Country:</label>
+      <input type="text" id="countryInput" placeholder="e.g., Gabon, France, USA" value="Gabon">
+    </div>
+    
+    <textarea id="phoneInput" placeholder="Enter phone numbers (one per line or comma separated)"></textarea>
+    
+    <div class="button-group">
+      <button id="startBtn">Start</button>
+      <button id="stopBtn">Stop</button>
+      <button id="closeBtn">Close</button>
+    </div>
+    
+    <div class="button-group">
+      <button id="saveAllBtn">Save All</button>
+      <button id="removeAllBtn">Remove All</button>
+    </div>
+    
+    <div class="button-group" id="smsButtonGroup" style="display: none;">
+      <button id="continueAfterSMSBtn">Continue After SMS</button>
+    </div>
+    
+    <div class="stats">
+      <div>Total: <span id="totalCount">0</span></div>
+      <div>Created: <span id="createdCount">0</span></div>
+    </div>
+    
+    <div id="status">Ready to start...</div>
+    
+    <div class="accounts-section">
+      <h4>Created Accounts</h4>
+      <div id="accountsList"></div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

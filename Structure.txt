@@ -1,0 +1,10 @@
+facebook-account-finder/
+├── manifest.json
+├── popup.html
+├── popup.js
+├── popup.js
+├── content.js
+└── icons/
+    ├── icon16.png
+    ├── icon48.png
+    └── icon128.png

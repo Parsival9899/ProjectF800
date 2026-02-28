@@ -1,0 +1,186 @@
+body {
+  width: 320px;
+  padding: 0;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.container {
+  background: #ecf0f1;
+  padding: 15px;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.header {
+  background: #10a37f;
+  color: white;
+  padding: 10px;
+  margin: -15px -15px 15px;
+  border-radius: 8px 8px 0 0;
+  text-align: center;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.input-group {
+  margin-bottom: 10px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+#countryInput {
+  width: 100%;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  padding: 8px;
+  box-sizing: border-box;
+  font-size: 12px;
+}
+
+#phoneInput {
+  width: 100%;
+  height: 80px;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  padding: 8px;
+  box-sizing: border-box;
+  resize: vertical;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 8px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+#startBtn {
+  background: #10a37f;
+}
+
+#startBtn:hover {
+  background: #0d8c6a;
+}
+
+#stopBtn {
+  background: #e67e22;
+}
+
+#stopBtn:hover {
+  background: #d35400;
+}
+
+#closeBtn {
+  background: #e74c3c;
+}
+
+#closeBtn:hover {
+  background: #c0392b;
+}
+
+#saveAllBtn {
+  background: #3498db;
+}
+
+#saveAllBtn:hover {
+  background: #2980b9;
+}
+
+#removeAllBtn {
+  background: #f39c12;
+}
+
+#removeAllBtn:hover {
+  background: #e67e22;
+}
+
+#continueAfterSMSBtn {
+  background: #9b59b6;
+}
+
+#continueAfterSMSBtn:hover {
+  background: #8e44ad;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  background: white;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #bdc3c7;
+}
+
+.stats div {
+  display: flex;
+  justify-content: space-between;
+}
+
+#status {
+  margin-top: 8px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #7f8c8d;
+  text-align: center;
+  padding: 8px;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #bdc3c7;
+}
+
+.accounts-section {
+  margin-top: 15px;
+  background: white;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #bdc3c7;
+}
+
+.accounts-section h4 {
+  margin: 0 0 10px 0;
+  font-size: 13px;
+  color: #2c3e50;
+}
+
+#accountsList {
+  max-height: 150px;
+  overflow-y: auto;
+  font-size: 11px;
+}
+
+.account-item {
+  padding: 6px;
+  margin-bottom: 5px;
+  background: #ecf0f1;
+  border-radius: 3px;
+  border-left: 3px solid #10a37f;
+}
+
+.account-item:last-child {
+  margin-bottom: 0;
+}
